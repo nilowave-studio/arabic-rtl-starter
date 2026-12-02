@@ -1,36 +1,88 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# قالب عربي RTL — Arabic RTL Starter
 
-## Getting Started
+قالب بداية عربي كامل الاتجاه (من اليمين لليسار)، مبني بـ **Next.js (App Router) + TypeScript + Tailwind CSS 4**. صُمم عربي أولاً، وليس ترجمة لقالب إنجليزي.
 
-First, run the development server:
+From the land of the Nile to the world — بواسطة [Nilowave](https://nilowave.pages.dev/).
+
+## لماذا هذا القالب؟
+
+معظم قوالب Next.js إنجليزية الاتجاه، وتحويلها للعربية يعني مطاردة مئات التفاصيل: هوامش مقلوبة، أسهم تشير للاتجاه الخاطئ، وأرقام مكسورة. هذا القالب يبدأ صحيحاً من أول سطر.
+
+## ما الذي بالداخل؟
+
+- `app/layout.tsx` — `<html lang="ar" dir="rtl">` وخط Cairo عبر `next/font` مع تحميل محسّن
+- `app/globals.css` — إعداد Tailwind 4 مع لوحة ألوان قابلة للتعديل وملاحظات RTL موثقة
+- `components/` — Navbar و Button و FeatureCard كنماذج جاهزة للتعديل
+- صفحة هبوط عربية كاملة كنموذج عملي
+
+## البدء
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+ثم افتح http://localhost:3000
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## قواعد RTL في Tailwind 4 (مهمة)
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Tailwind 4 يستخدم الخصائص المنطقية تلقائياً، فهذه الكلاسات تنقلب مع الاتجاه بدون إعداد:
 
-## Learn More
+| استخدم (منطقي) | بدلاً من (فيزيائي) |
+| --- | --- |
+| `ms-4` / `me-4` | `ml-4` / `mr-4` |
+| `ps-6` / `pe-6` | `pl-6` / `pr-6` |
+| `start-0` / `end-0` | `left-0` / `right-0` |
+| `text-start` / `text-end` | `text-left` / `text-right` |
 
-To learn more about Next.js, take a look at the following resources:
+- الأسهم التي تعني «التقدّم» أو «التالي» تحتاج قلباً يدوياً في RTL: أضف `rtl:-scale-x-100`.
+- الأرقام والأسعار: استخدم class الجاهز `.nums-latin` لأرقام غربية ثابتة العرض.
+- لتغيير الخط إلى Tajawal أو IBM Plex Sans Arabic: عدّل `app/layout.tsx` فقط.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## التبديل بين العربية والإنجليزية
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+القالب يبدأ عربياً. لدعم اللغتين معاً غيّر `lang` و `dir` ديناميكياً في `layout.tsx` حسب لغة الصفحة، وكل الهوامش المنطقية ستنقلب وحدها.
 
-## Deploy on Vercel
+## نسخة Pro
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+نسخة مدفوعة بصفحات إضافية (تسعير، لوحة تحكم، نماذج جاهزة) قريباً على [Gumroad](https://nilowave.gumroad.com/).
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## الترخيص
+
+MIT — راجع [LICENSE](LICENSE).
+
+---
+
+# Arabic RTL Starter (English)
+
+A complete RTL (right-to-left) Arabic starter template built with **Next.js (App Router) + TypeScript + Tailwind CSS 4**. Designed Arabic-first, not translated from an English template.
+
+From the land of the Nile to the world — by [Nilowave](https://nilowave.pages.dev/).
+
+## Why this starter?
+
+Most Next.js starters are LTR. Turning one Arabic means hunting hundreds of details: flipped margins, arrows pointing the wrong way, broken numbers. This template starts correct from the first line.
+
+## Features
+
+- `app/layout.tsx` — `<html lang="ar" dir="rtl">` and the Cairo font via `next/font` with optimized loading
+- `app/globals.css` — Tailwind 4 setup with an editable color palette and documented RTL notes
+- `components/` — Navbar, Button and FeatureCard as ready-to-edit examples
+- A complete Arabic landing page as a working sample
+
+## Quick start
+
+```bash
+npm install
+npm run dev
+```
+
+Then open http://localhost:3000
+
+## RTL notes (Tailwind 4)
+
+Tailwind 4 uses logical properties automatically. Always prefer the logical utilities (`ms-`, `me-`, `ps-`, `pe-`, `start-`, `end-`, `text-start`) over physical ones. Directional arrows still need a manual flip: add `rtl:-scale-x-100`. Use the included `.nums-latin` class for fixed-width western digits. To switch the font to Tajawal or IBM Plex Sans Arabic, edit `app/layout.tsx` only.
+
+## License
+
+MIT — see [LICENSE](LICENSE). Free for personal and commercial use.
