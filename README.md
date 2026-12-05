@@ -49,7 +49,7 @@ Tailwind 4 يستخدم الخصائص المنطقية تلقائياً، فه�
 
 ## الترخيص
 
-MIT — راجع [LICENSE](LICENSE).
+مرخّص برخصة نايلو ويف ستوديو 1.0: الاستخدام مجاني، ولا يُسمح بالتعديل أو إعادة التوزيع دون إذن كتابي. راجع [LICENSE](LICENSE).
 
 ---
 
@@ -85,4 +85,4 @@ Tailwind 4 uses logical properties automatically. Always prefer the logical util
 
 ## License
 
-MIT — see [LICENSE](LICENSE). Free for personal and commercial use.
+Licensed under the Nilowave Studio Licence 1.0: free to use, no modification or redistribution without written permission. See [LICENSE](LICENSE).
