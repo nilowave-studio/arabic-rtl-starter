@@ -4,6 +4,8 @@
 
 From the land of the Nile to the world — بواسطة [Nilowave](https://nilowave.pages.dev/).
 
+**نسخة HTML وCSS وJS من غير build:** مجلد [`html-starter/`](html-starter) — صفحة عربية كاملة من غير Next.js ومن غير أي مكتبة.
+
 ## لماذا هذا القالب؟
 
 معظم قوالب Next.js إنجليزية الاتجاه، وتحويلها للعربية يعني مطاردة مئات التفاصيل: هوامش مقلوبة، أسهم تشير للاتجاه الخاطئ، وأرقام مكسورة. هذا القالب يبدأ صحيحاً من أول سطر.
@@ -58,6 +60,8 @@ Tailwind 4 يستخدم الخصائص المنطقية تلقائياً، فه�
 A complete RTL (right-to-left) Arabic starter template built with **Next.js (App Router) + TypeScript + Tailwind CSS 4**. Designed Arabic-first, not translated from an English template.
 
 From the land of the Nile to the world — by [Nilowave](https://nilowave.pages.dev/).
+
+**No-build HTML/CSS/JS version:** [`html-starter/`](html-starter) — a complete Arabic RTL page with no framework and no build step.
 
 ## Why this starter?
 
