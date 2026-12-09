@@ -34,7 +34,9 @@ Skip link, visible `:focus-visible` outlines, `aria-pressed` on the theme button
 
 ## Licence
 
-Nilowave Studio Licence 1.0: free to use; no modification or redistribution without written permission. See [LICENSE](../LICENSE).
+MIT: take it, change it, ship it, and keep the copyright notice. See [LICENSE](../LICENSE).
+
+The products it links to stay under the Nilowave Studio License 1.0: use only.
 
 ---
 
@@ -74,4 +76,6 @@ Nilowave Studio Licence 1.0: free to use; no modification or redistribution with
 
 ## الترخيص
 
-مرخّص برخصة نايلو ويف ستوديو ١.٠: الاستخدام مجاني، ولا يُسمح بالتعديل أو إعادة التوزيع دون إذن كتابي. راجع [LICENSE](../LICENSE).
+الكود مرخّص بـ MIT: خده وعدّل عليه وانشره، بشرط الإبقاء على إشعار حقوق النشر. راجع [LICENSE](../LICENSE).
+
+المنتجات اللي بيوصّل ليها لسه برخصة نايلو ويف ستوديو ١.٠ — استخدام فقط.
