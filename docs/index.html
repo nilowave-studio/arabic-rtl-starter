@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>قالب عربي RTL — Arabic RTL Starter</title>
+  <meta name="description" content="قالب HTML وCSS وJavaScript عربي بالكامل من اليمين لليسار: خطوط عربية، نماذج، جداول، أزرار، ووضع ليلي. Arabic-first RTL starter with no build step.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">تخطَّ إلى المحتوى</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#main" aria-label="Nilowave">
+        <svg class="brand-mark" viewBox="0 0 48 48" aria-hidden="true" focusable="false">
+          <circle cx="24" cy="18" r="9" fill="var(--gold)"/>
+          <path d="M6 34c6-4 12-4 18 0s12 4 18 0" fill="none" stroke="var(--gold)" stroke-width="3" stroke-linecap="round"/>
+          <path d="M6 41c6-4 12-4 18 0s12 4 18 0" fill="none" stroke="var(--gold)" stroke-width="3" stroke-linecap="round" opacity=".55"/>
+        </svg>
+        <span class="brand-text">Nilowave <span class="brand-sub">RTL Starter</span></span>
+      </a>
+
+      <nav class="nav" id="nav" aria-label="التنقل الرئيسي">
+        <a href="#components">المكونات</a>
+        <a href="#form">النماذج</a>
+        <a href="#table">الجداول</a>
+        <a href="#notes">ملاحظات RTL</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="btn btn-ghost btn-icon" id="theme-toggle" type="button" aria-pressed="false" aria-label="تبديل الوضع الليلي">
+          <span class="theme-label">ليلي</span>
+        </button>
+        <button class="btn btn-ghost btn-icon nav-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="nav" aria-label="فتح القائمة">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero wrap">
+      <p class="eyebrow">من أرض النيل إلى العالم</p>
+      <h1>قالب عربي جاهز من أول سطر</h1>
+      <p class="lead">اتجاه من اليمين لليسار، خطوط عربية، نماذج وجداول وأزرار — ملفات HTML وCSS وJavaScript بس، من غير أي build ولا مكتبات.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#components">شوف المكونات</a>
+        <a class="btn btn-secondary" href="#notes">قواعد RTL</a>
+      </div>
+      <dl class="stats">
+        <div><dt>ملفات</dt><dd>٣</dd></div>
+        <div><dt>مكتبات</dt><dd>٠</dd></div>
+        <div><dt>الوضع الليلي</dt><dd>جاهز</dd></div>
+      </dl>
+    </section>
+
+    <section class="wrap section" id="components">
+      <h2>المكونات</h2>
+      <div class="cards">
+        <article class="card">
+          <h3>اتجاه منطقي</h3>
+          <p>الهوامش والحشو كلها بـ<code>inline-start</code> و<code>inline-end</code>، فالصفحة تنقلب لوحدها لو غيّرت <code>dir</code>.</p>
+        </article>
+        <article class="card">
+          <h3>خطوط عربية</h3>
+          <p>خط النظام العربي أولاً، وبديل Cairo من Google Fonts لو حبيت — سطر واحد في <code>styles.css</code>.</p>
+        </article>
+        <article class="card">
+          <h3>وضع ليلي</h3>
+          <p>زر واحد يبدّل الثيم ويحفظ الاختيار في <code>localStorage</code>، ومتغيرات CSS هي اللي بتتغير.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="wrap section" id="form">
+      <h2>نموذج</h2>
+      <form class="form" id="demo-form" novalidate>
+        <div class="field">
+          <label for="name">الاسم</label>
+          <input id="name" name="name" type="text" autocomplete="name" placeholder="محمد عبد الرحيم" required>
+          <p class="error" data-error-for="name" hidden></p>
+        </div>
+        <div class="field">
+          <label for="email">البريد الإلكتروني</label>
+          <input id="email" name="email" type="email" autocomplete="email" placeholder="name@example.com" required>
+          <p class="error" data-error-for="email" hidden></p>
+        </div>
+        <div class="field">
+          <label for="topic">الموضوع</label>
+          <select id="topic" name="topic">
+            <option value="design">تصميم</option>
+            <option value="dev">تطوير</option>
+            <option value="content">محتوى</option>
+          </select>
+        </div>
+        <div class="field field-wide">
+          <label for="message">الرسالة</label>
+          <textarea id="message" name="message" rows="4" placeholder="اكتب رسالتك هنا"></textarea>
+        </div>
+        <label class="checkbox field-wide">
+          <input type="checkbox" id="agree" name="agree">
+          <span>أوافق على شروط الاستخدام</span>
+        </label>
+        <div class="form-actions field-wide">
+          <button class="btn btn-primary" type="submit">إرسال</button>
+          <button class="btn btn-ghost" type="reset">تفريغ</button>
+        </div>
+        <p class="success" id="form-success" role="status" hidden>تم الإرسال — النموذج ده ديمو، مفيش بيانات بتتبعت لأي سيرفر.</p>
+      </form>
+    </section>
+
+    <section class="wrap section" id="table">
+      <h2>جدول</h2>
+      <div class="table-tools">
+        <label class="sr-only" for="filter">فلترة الجدول</label>
+        <input id="filter" type="search" placeholder="فلترة بالاسم أو المدينة">
+      </div>
+      <div class="table-wrap">
+        <table>
+          <caption>بيانات تجريبية — اضغط على العنوان للترتيب</caption>
+          <thead>
+            <tr>
+              <th scope="col"><button class="th-sort" type="button" data-sort="name">الاسم</button></th>
+              <th scope="col"><button class="th-sort" type="button" data-sort="city">المدينة</button></th>
+              <th scope="col"><button class="th-sort" type="button" data-sort="amount">المبلغ</button></th>
+            </tr>
+          </thead>
+          <tbody id="table-body">
+            <tr><td>سارة أحمد</td><td>القاهرة</td><td>١٬٢٠٠</td></tr>
+            <tr><td>يوسف كمال</td><td>الإسكندرية</td><td>٨٥٠</td></tr>
+            <tr><td>مريم حسن</td><td>أسوان</td><td>٢٬٤٠٠</td></tr>
+            <tr><td>عمر فتحي</td><td>المنصورة</td><td>٦٠٠</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="wrap section" id="notes">
+      <h2>ملاحظات RTL</h2>
+      <ul class="notes">
+        <li>استخدم <code>margin-inline</code> و<code>padding-inline</code> بدل <code>left</code>/<code>right</code>.</li>
+        <li>الأسهم اللي معناها «التالي» تحتاج قلب: <code>transform: scaleX(-1)</code> في RTL.</li>
+        <li>الأرقام: استخدم <code>font-variant-numeric: tabular-nums</code> للأعمدة الرقمية.</li>
+        <li>ابدأ كل ملف بـ<code>dir="rtl"</code> على <code>html</code>، وخلي الترجمة تغيّره لـ<code>ltr</code> عند الحاجة.</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p>Nilowave Studio — من أرض النيل إلى العالم.</p>
+      <p class="muted">© <span id="year">2026</span> Nilowave. رخصة نايلو ويف ستوديو ١.٠.</p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
