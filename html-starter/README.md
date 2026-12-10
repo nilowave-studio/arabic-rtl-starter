@@ -4,6 +4,8 @@ A complete, Arabic-first RTL page in plain **HTML, CSS and JavaScript**. No buil
 
 Part of the [Arabic RTL Starter](../) family by **Nilowave** — from the land of the Nile to the world.
 
+**Live demo:** <https://nilowave-studio.github.io/arabic-rtl-starter/>
+
 ## What's inside
 
 | File | What it gives you |
