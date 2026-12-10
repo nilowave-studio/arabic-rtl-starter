@@ -4,6 +4,8 @@
 
 From the land of the Nile to the world — بواسطة [Nilowave](https://nilowave.pages.dev/).
 
+**ديمو مباشر / Live demo:** <https://nilowave-studio.github.io/arabic-rtl-starter/>
+
 **نسخة HTML وCSS وJS من غير build:** مجلد [`html-starter/`](html-starter) — صفحة عربية كاملة من غير Next.js ومن غير أي مكتبة.
 
 ## لماذا هذا القالب؟
